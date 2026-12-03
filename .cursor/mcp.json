@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "webflow-oktoberfest-tours": {
+      "url": "https://mcp.webflow.com/mcp"
+    }
+  }
+}

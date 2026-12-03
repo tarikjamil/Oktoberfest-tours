@@ -1,0 +1,43 @@
+---
+description: Pin Webflow MCP + site identity for Oktoberfest Tours (this repo only)
+alwaysApply: true
+---
+
+# Webflow — Oktoberfest Tours (project-scoped)
+
+## MCP server (mandatory)
+
+- **MCP server name:** `webflow-oktoberfest-tours`
+- Config: `.cursor/mcp.json` → `https://mcp.webflow.com/mcp` only
+- **Never** use `plugin-webflow-webflow` or any other repo’s Webflow MCP connection
+- If `webflow-oktoberfest-tours` is not authenticated **or** shows **0 tools**, ask the user to fix/authenticate it — **do not fall back** to another Webflow MCP
+
+## Site identity
+
+| Field | Value |
+| --- | --- |
+| Display name | Oktoberfest Tours |
+| Short name / subdomain | `oktoberfest-tours-staging` |
+| Site ID | `670e1deb3517201374571209` |
+| Staging URL | https://oktoberfest-tours-staging.webflow.io/ |
+| Live URL | https://www.oktoberfesttours.com/ (apex `oktoberfesttours.com` → www) |
+| Custom code host | Netlify: https://oktoberfest-tours.netlify.app/ |
+
+**Do not confuse** with `https://oktoberfest-tours.webflow.io/` — that is a **different** Webflow site (`6557498ac0d31d68b2f58e0f`, Bucket List Events).
+
+## Safety
+
+- Do **not** publish, edit CMS, or change Designer content until sites have been listed via **`webflow-oktoberfest-tours`** and only this site/workspace access is verified.
+- Scope all Webflow tool calls to site ID `670e1deb3517201374571209`.
+
+## Troubleshooting (0 tools)
+
+If `webflow-oktoberfest-tours` is green but shows **0 tools**:
+
+1. Disable the Webflow plugin MCP (`plugin-webflow-webflow`) in this workspace
+2. Logout/clear auth on `webflow-oktoberfest-tours`
+3. Authenticate again
+4. In OAuth, select the correct workspace and **CHECK this site** (greyed-out = not owner/admin → will stay at 0 tools)
+5. Confirm UI shows **~37 tools**, not 0
+
+Healthy log signal: `auth=valid` (not `auth=unknown`)
