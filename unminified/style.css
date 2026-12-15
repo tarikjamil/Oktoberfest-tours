@@ -91,3 +91,20 @@
 .bestof--link:hover img {
   transform: scale(1.1); /* Scale image on hover */
 }
+
+/* Package FAQ accordion — Pamplona-style */
+.faq--question .heading--28,
+.faq--question .heading--24 {
+  flex: 1;
+  margin: 0;
+}
+.faq--icon {
+  transition: transform 0.3s cubic-bezier(0.33, 1, 0.68, 1);
+}
+.faq--question.open .faq--icon {
+  transform: rotate(45deg);
+}
+.faq--response {
+  height: 0px;
+  overflow: hidden;
+}

@@ -10,7 +10,7 @@ document.addEventListener("DOMContentLoaded", function () {
       perPage: 2,
       perMove: 1,
       gap: "24rem",
-      arrows: false,
+      arrows: true,
       pagination: false,
       breakpoints: {
         991: {
@@ -35,7 +35,7 @@ document.addEventListener("DOMContentLoaded", function () {
       perPage: 1,
       perMove: 1,
       gap: "24rem",
-      arrows: false,
+      arrows: true,
       pagination: false,
       breakpoints: {
         991: {
