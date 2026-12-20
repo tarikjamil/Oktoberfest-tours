@@ -14,13 +14,12 @@ const SUBJECT = "";
 
 const DRAFT = `Hey Toby,
 
-Quick update on Oktoberfest.
+Right now the FAQ block on packages is shared, same questions on every package page. Content lives in the FAQs collection in Webflow CMS.
 
-Package inquire forms are fixed and styled like Pamplona, homepage sliders are working again, and form fills are tracked in GA (with the page path) so we can see which pages convert.
+If you want different FAQs per package, I can set that up so each package has its own selection (you pick which questions show on which package). Happy to do that if useful.
 
-let me know what other tasks the other company wants us to do on the site as well as if you have specific tasks for me
-
-thanks`;
+let me know
+`;
 
 export default function ClientMessageDraft() {
   const [message, setMessage] = useCanvasState("message", DRAFT);
@@ -38,8 +37,8 @@ export default function ClientMessageDraft() {
       </Stack>
 
       <Callout tone="info">
-        Toby · WhatsApp · same register as your Pamplona update · no AI
-        visibility rehash
+        Toby · reply to per-package FAQ question · currently shared FAQs CMS ·
+        offer MultiReference setup
       </Callout>
 
       <Stack gap={6}>
